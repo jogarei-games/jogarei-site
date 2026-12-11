@@ -1,0 +1,1 @@
+import{n as e}from"./like.DwQ2repv.js";e();

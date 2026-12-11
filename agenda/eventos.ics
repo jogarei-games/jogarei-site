@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jogarei//Agenda//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Eventos e festivais de games brasileiros (Jogarei)
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:ep-games-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:EP Games 2027
+LOCATION:Campinas\, SP
+URL:https://jogarei.com.br/agenda/ep-games-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/ep-games-
+ 2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-festival-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:BIG Festival 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/big-festival-2027/
+DESCRIPTION:Festival. Mais na agenda: https://jogarei.com.br/agenda/big-fes
+ tival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:gamescom-latam-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:gamescom latam 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/gamescom-latam-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/gamescom-
+ latam-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:brasilia-game-festival-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Brasília Game Festival 2027
+LOCATION:Brasília\, DF
+URL:https://jogarei.com.br/agenda/brasilia-game-festival-2027/
+DESCRIPTION:Festival. Mais na agenda: https://jogarei.com.br/agenda/brasili
+ a-game-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:sbgames-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271009
+SUMMARY:SBGames 2027
+LOCATION:Porto Alegre\, RS
+URL:https://jogarei.com.br/agenda/sbgames-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/sbgames-2
+ 027/
+END:VEVENT
+BEGIN:VEVENT
+UID:bgs-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271013
+SUMMARY:Brasil Game Show 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/bgs-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/bgs-2027/
+END:VEVENT
+END:VCALENDAR

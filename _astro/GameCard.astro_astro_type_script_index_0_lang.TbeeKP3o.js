@@ -1,0 +1,1 @@
+import"./defer-images.Co7IgsYR.js";document.addEventListener(`error`,e=>{let t=e.target;t instanceof HTMLImageElement&&t.hasAttribute(`data-card-art`)&&(t.dataset.proxyFallback&&!t.dataset.cardRetried?t.dataset.cardRetried=`1`:t.closest(`.cover`)?.classList.add(`failed`))},!0);

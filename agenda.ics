@@ -1,0 +1,293 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jogarei//Agenda//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Agenda dos games brasileiros (Jogarei)
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:mago-brazilian-gamejam-0@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mago Brazilian GameJam #0
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/mago-brazilian-gamejam-0/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/mago-brazili
+ an-gamejam-0/
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-br-natal-2@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:Godot BR natal 2
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/godot-br-natal-2/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/godot-br-nat
+ al-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-keep-evading@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Keep Evading
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/keep-evading/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/keep-
+ evading/
+END:VEVENT
+BEGIN:VEVENT
+UID:piauindie-game-jam-2026@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Piauindie Game Jam 2026
+LOCATION:PI
+URL:https://jogarei.com.br/agenda/piauindie-game-jam-2026/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/piauindie-ga
+ me-jam-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-overspray@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:OVERSPRAY
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/overspray/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/overs
+ pray/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-tasty-business@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Tasty Business
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/tasty-business/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/tasty
+ -business/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-dragon-up-together@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Dragon Up! Together
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/dragon-up-together/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/drago
+ n-up-together/
+END:VEVENT
+BEGIN:VEVENT
+UID:gigajam4@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270111
+SUMMARY:GIGAJAM #4 | Especial de Fim de Ano | Year-End Special
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/gigajam4/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/gigajam4/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-droid-escape@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Droid Escape
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/droid-escape/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/droid
+ -escape/
+END:VEVENT
+BEGIN:VEVENT
+UID:maratona-d20age@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270125
+SUMMARY:1ª Maratona Criativa d20age RPG de Dédalos Sinistros!
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/maratona-d20age/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/maratona-d20
+ age/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-mikene-s-aspects@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Mikene's Aspects
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/mikene-s-aspects/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/miken
+ e-s-aspects/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-to-kill-a-god@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:To Kill a God
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/to-kill-a-god/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/to-ki
+ ll-a-god/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-cluckopia@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Cluckopia
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/cluckopia/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/cluck
+ opia/
+END:VEVENT
+BEGIN:VEVENT
+UID:ep-games-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270125
+SUMMARY:EP Games 2027
+LOCATION:Campinas\, SP
+URL:https://jogarei.com.br/agenda/ep-games-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/ep-games-
+ 2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-game-jam-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270201
+SUMMARY:Global Game Jam 2027
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/global-game-jam-2027/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/global-game-
+ jam-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-supa-market-simulador-de-supermercado-japones@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+SUMMARY:Supa-Market: Simulador de Supermercado Japonês
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/supa-market-simulador-de-supermercado-japon
+ es/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/supa-
+ market-simulador-de-supermercado-japones/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-kamigami-spirits-of-the-nature@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Kamigami: Spirits of the Nature
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/kamigami-spirits-of-the-nature/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/kamig
+ ami-spirits-of-the-nature/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-setpoint-volleyball@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:SetPoint Volleyball
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/setpoint-volleyball/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/setpo
+ int-volleyball/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-tell-me-your-tale@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Tell me Your Tale
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/tell-me-your-tale/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/tell-
+ me-your-tale/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-cosmic-wilker@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cosmic Wilker
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/cosmic-wilker/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/cosmi
+ c-wilker/
+END:VEVENT
+BEGIN:VEVENT
+UID:big-festival-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:BIG Festival 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/big-festival-2027/
+DESCRIPTION:Festival. Mais na agenda: https://jogarei.com.br/agenda/big-fes
+ tival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:gamescom-latam-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270426
+SUMMARY:gamescom latam 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/gamescom-latam-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/gamescom-
+ latam-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:brasilia-game-festival-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Brasília Game Festival 2027
+LOCATION:Brasília\, DF
+URL:https://jogarei.com.br/agenda/brasilia-game-festival-2027/
+DESCRIPTION:Festival. Mais na agenda: https://jogarei.com.br/agenda/brasili
+ a-game-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:sbgames-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271005
+DTEND;VALUE=DATE:20271009
+SUMMARY:SBGames 2027
+LOCATION:Porto Alegre\, RS
+URL:https://jogarei.com.br/agenda/sbgames-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/sbgames-2
+ 027/
+END:VEVENT
+BEGIN:VEVENT
+UID:bgs-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271013
+SUMMARY:Brasil Game Show 2027
+LOCATION:São Paulo\, SP
+URL:https://jogarei.com.br/agenda/bgs-2027/
+DESCRIPTION:Evento. Mais na agenda: https://jogarei.com.br/agenda/bgs-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:lancamento-searena@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+SUMMARY:SeArena
+LOCATION:Online
+URL:https://jogarei.com.br/jogo/searena/
+DESCRIPTION:Lançamento. Página do jogo: https://jogarei.com.br/jogo/seare
+ na/
+END:VEVENT
+END:VCALENDAR

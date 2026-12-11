@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rádio Jogarei</title>
+    <link>https://jogarei.com.br/radio/</link>
+    <atom:link href="https://jogarei.com.br/radio/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Conversas do HubSampaGames, o hub de games da Prefeitura de São Paulo, e entrevistas do Jogarei com quem faz jogos no Brasil, sobre fazer, vender e trabalhar com jogos. Publicado pelo Jogarei, o catálogo de jogos feitos no Brasil, com o crédito de cada conversa no seu episódio.</description>
+    <language>pt-br</language>
+    <copyright>Conversas de HubSampaGames, publicadas pelo Jogarei com autorização.</copyright>
+    <lastBuildDate>Tue, 08 Dec 2026 15:00:00 +0000</lastBuildDate>
+    <image><url>https://jogarei.com.br/radio/capa-podcast.jpg</url><title>Rádio Jogarei</title><link>https://jogarei.com.br/radio/</link></image>
+    <itunes:image href="https://jogarei.com.br/radio/capa-podcast.jpg"/>
+    <itunes:author>HubSampaGames</itunes:author>
+    <itunes:owner><itunes:name>Jogarei</itunes:name><itunes:email>contato@jogarei.com.br</itunes:email></itunes:owner>
+    <itunes:category text="Leisure"><itunes:category text="Video Games"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <podcast:guid>abdde445-1d86-5124-bf53-9d2d4a0a071d</podcast:guid>
+    <podcast:locked owner="contato@jogarei.com.br">yes</podcast:locked>
+    <item>
+      <title>Submechanophobia: a baleia no fundo do lago</title>
+      <link>https://jogarei.com.br/radio/submechanophobia/</link>
+      <guid isPermaLink="false">submechanophobia</guid>
+      <pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
+      <description>No primeiro Bate-papo no Jogarei, Lucas Parise e Rogério Pereira, da Continuous Studios, contam como fazem Submechanophobia, um terror em capítulos em que cada criatura existe de verdade, a começar por uma baleia animatrônica no fundo de um lago desde 1969. Falam de marketing sem verba, de lançar depois do GTA VI, de tradução e do Kickstarter que não aceita projetos do Brasil.
+
+Bate-papo no Jogarei, do Jogarei, na Rádio Jogarei: https://jogarei.com.br/radio/submechanophobia/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/submechanophobia.mp3?v=f4ab4f7fdb" length="17339815" type="audio/mpeg"/>
+      <itunes:duration>1909</itunes:duration>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/submechanophobia/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Bate-papo com os vencedores da Game Jam do Hub</title>
+      <link>https://jogarei.com.br/radio/desVDdEIjGk/</link>
+      <guid isPermaLink="false">desVDdEIjGk</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+      <description>No episódio desta semana, o host Zett Ribeiro recebe um representante de cada grupo no pódio da primeira Game Jam do Hub Sampa Games.
+
+Em um bate-papo sobre o evento, os vencedores Diogo Antonny, Luís Guilherme Triñanes e Rafael Antônio contam sobre as experiências de suas equipes durante o desafio de desenvolver um jogo em menos de dois dias.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/desVDdEIjGk/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/desVDdEIjGk.mp3?v=0b8b155b00" length="28088781" type="audio/mpeg"/>
+      <itunes:duration>3511</itunes:duration>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/desVDdEIjGk/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Diversidade nos Games</title>
+      <link>https://jogarei.com.br/radio/BOAS3NoGjG8/</link>
+      <guid isPermaLink="false">BOAS3NoGjG8</guid>
+      <pubDate>Thu, 19 Nov 2026 15:00:00 +0000</pubDate>
+      <description>No episódio desta semana, o host Sandro Morishita recebe Rennan Costa, coordenador de eSports na Diversigames, para uma discussão sobre diversidade no cenário e na indústria de games.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/BOAS3NoGjG8/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/BOAS3NoGjG8.mp3?v=669b9e8276" length="27029464" type="audio/mpeg"/>
+      <itunes:duration>3379</itunes:duration>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/BOAS3NoGjG8/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Programação e IA nos Games</title>
+      <link>https://jogarei.com.br/radio/wuD8RRH0qhg/</link>
+      <guid isPermaLink="false">wuD8RRH0qhg</guid>
+      <pubDate>Fri, 06 Nov 2026 15:00:00 +0000</pubDate>
+      <description>No episódio desta semana, o host Sandro Morishita recebe Felipe Moreno, coordenador da CoDev, para um bate-papo sobre programação e IA nos jogos eletrônicos.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/wuD8RRH0qhg/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/wuD8RRH0qhg.mp3?v=ac1b54d7e4" length="29954342" type="audio/mpeg"/>
+      <itunes:duration>3744</itunes:duration>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/wuD8RRH0qhg/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Carreiras nos Games</title>
+      <link>https://jogarei.com.br/radio/5GOkUwWkL2Q/</link>
+      <guid isPermaLink="false">5GOkUwWkL2Q</guid>
+      <pubDate>Fri, 23 Oct 2026 15:00:00 +0000</pubDate>
+      <description>No bate-papo dessa semana, o host Marcello de Negri recebe o convidado Vinícius Junqueira para uma conversa sobre carreiras na indústria de games.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/5GOkUwWkL2Q/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/5GOkUwWkL2Q.mp3?v=e6e6fa4157" length="21060589" type="audio/mpeg"/>
+      <itunes:duration>2633</itunes:duration>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/5GOkUwWkL2Q/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Community Management e Marketing de Games</title>
+      <link>https://jogarei.com.br/radio/Is2QGNbRMog/</link>
+      <guid isPermaLink="false">Is2QGNbRMog</guid>
+      <pubDate>Thu, 08 Oct 2026 15:00:00 +0000</pubDate>
+      <description>Nesta edição virtual do Hub Sampa Games Podcast, o host Sandro Morishita convida Mazi Ferraz, Community &amp; Social Media Manager, para uma conversa sobre Community Management e Marketing na indústria de games.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/Is2QGNbRMog/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/Is2QGNbRMog.mp3?v=654bac84c2" length="31778943" type="audio/mpeg"/>
+      <itunes:duration>3972</itunes:duration>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/Is2QGNbRMog/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Inclusão nos Esports</title>
+      <link>https://jogarei.com.br/radio/cZe5DVECewk/</link>
+      <guid isPermaLink="false">cZe5DVECewk</guid>
+      <pubDate>Fri, 25 Sep 2026 15:00:00 +0000</pubDate>
+      <description>Os hosts Marcello de Negri e Miguel Fonseca recebem Cynthya Rodrigues, creator e gamer speaker, para uma conversa sobre inclusão no cenário de esports.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/cZe5DVECewk/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/cZe5DVECewk.mp3?v=421b64f0f4" length="16287286" type="audio/mpeg"/>
+      <itunes:duration>2036</itunes:duration>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/cZe5DVECewk/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Jogando e Aprendendo</title>
+      <link>https://jogarei.com.br/radio/bCTbJ8EAUng/</link>
+      <guid isPermaLink="false">bCTbJ8EAUng</guid>
+      <pubDate>Wed, 09 Sep 2026 15:00:00 +0000</pubDate>
+      <description>Na primeira edição virtual do Hub Sampa Games Podcast, o host Sandro Morishita convida o professor, escritor e game designer Fernando Tupy para uma conversa sobre como é o impacto dos jogos na vida das pessoas.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/bCTbJ8EAUng/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/bCTbJ8EAUng.mp3?v=a77ab17b34" length="36570427" type="audio/mpeg"/>
+      <itunes:duration>4571</itunes:duration>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/bCTbJ8EAUng/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Por Dentro dos Jogos UGC</title>
+      <link>https://jogarei.com.br/radio/P2-ufNlL8kg/</link>
+      <guid isPermaLink="false">P2-ufNlL8kg</guid>
+      <pubDate>Thu, 27 Aug 2026 15:00:00 +0000</pubDate>
+      <description>Os hosts Bruno Andrade e Zett Ribeiro convidam Luiz Carlos Alencar, fundador da Surprise, para uma conversa sobre User-Generated Content (UGC) na indústria de jogos, principalmente nas plataformas de Fortnite, Roblox e Minecraft.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/P2-ufNlL8kg/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/P2-ufNlL8kg.mp3?v=cfa10e29c4" length="32834290" type="audio/mpeg"/>
+      <itunes:duration>4104</itunes:duration>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/P2-ufNlL8kg/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Recrutamento em Games</title>
+      <link>https://jogarei.com.br/radio/dVE1jNqPeWo/</link>
+      <guid isPermaLink="false">dVE1jNqPeWo</guid>
+      <pubDate>Fri, 14 Aug 2026 15:00:00 +0000</pubDate>
+      <description>Nesse episódio do Podcast Hub Sampa Games, o host Sandro Morishita e o convidado Eduardo Reis conversam sobre processos seletivos e recrutamento na indústria de jogos. No papo, Eduardo traz sua experiência como recrutador em games e compartilha sua visão para os desenvolvedores da área.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/dVE1jNqPeWo/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/dVE1jNqPeWo.mp3?v=935178fb62" length="28964824" type="audio/mpeg"/>
+      <itunes:duration>3621</itunes:duration>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/dVE1jNqPeWo/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Consumo de Mídia Física nos Games</title>
+      <link>https://jogarei.com.br/radio/B8LKQTK4anE/</link>
+      <guid isPermaLink="false">B8LKQTK4anE</guid>
+      <pubDate>Wed, 29 Jul 2026 15:00:00 +0000</pubDate>
+      <description>Nesse episódio do Podcast Hub Sampa Games, o host Sandro Morishita recebe o convidado Thomas Leme para uma discussão sobre a relação de consumo dos gamers com os jogos de mídia física.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/B8LKQTK4anE/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/B8LKQTK4anE.mp3?v=ce1af9885f" length="31004883" type="audio/mpeg"/>
+      <itunes:duration>3876</itunes:duration>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/B8LKQTK4anE/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>A Economia Global de Games</title>
+      <link>https://jogarei.com.br/radio/9k3Lt2gsga4/</link>
+      <guid isPermaLink="false">9k3Lt2gsga4</guid>
+      <pubDate>Wed, 15 Jul 2026 15:00:00 +0000</pubDate>
+      <description>Nesse episódio do Podcast Hub Sampa Games, o host Marcello de Negri recebe os convidados Maximiliano Zorzett, Rob Vitorino e Kauê Santos, dos times de Marketing e Produção de Ragnarok Online LATAM.
+
+No bate-papo, os convidados conversam sobre a economia global de games, abordando temas como nostalgia, acessibilidade e gestão de comunidades no universo de games.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/9k3Lt2gsga4/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/9k3Lt2gsga4.mp3?v=0a54ab7279" length="21932034" type="audio/mpeg"/>
+      <itunes:duration>2741</itunes:duration>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/9k3Lt2gsga4/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Mulheres nos games com Sofia Bedeschi</title>
+      <link>https://jogarei.com.br/radio/hos9ZUxQkrs/</link>
+      <guid isPermaLink="false">hos9ZUxQkrs</guid>
+      <pubDate>Wed, 01 Jul 2026 15:00:00 +0000</pubDate>
+      <description>No episódio de hoje, Shai Freitas e Mush Spavier, alunas do Hub Sampa Games, entrevistam Sofia Bedeschi, fundadora da comunidade Mulheres no e-Sports.
+
+Em um bate-papo repleto de referências, conselhos e reflexões, as convidadas abordam a participação das mulheres em diversos aspectos dos games e dos e-Sports.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/hos9ZUxQkrs/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/hos9ZUxQkrs.mp3?v=af20c1c7c0" length="25269438" type="audio/mpeg"/>
+      <itunes:duration>3159</itunes:duration>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/hos9ZUxQkrs/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Conheça os Instrutores do Hub: Renato Campos</title>
+      <link>https://jogarei.com.br/radio/lS6dkMEN2v8/</link>
+      <guid isPermaLink="false">lS6dkMEN2v8</guid>
+      <pubDate>Wed, 17 Jun 2026 15:00:00 +0000</pubDate>
+      <description>Neste episódio, chamamos Renato Campos, instrutor do curso Game Dev aqui do Hub Sampa Games! 🎮
+
+Conheça a trajetória de Renato e descubra como é ensinar no curso Game Dev. Ao longo da conversa, ele também oferece dicas valiosas sobre colaboração e trabalho em equipe entre as diferentes áreas que compõem o desenvolvimento de jogos.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/lS6dkMEN2v8/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/lS6dkMEN2v8.mp3?v=98db6af03b" length="22764399" type="audio/mpeg"/>
+      <itunes:duration>2846</itunes:duration>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/lS6dkMEN2v8/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Conheça os Instrutores do Hub: Marina Evangelista</title>
+      <link>https://jogarei.com.br/radio/A6W_mk65pFE/</link>
+      <guid isPermaLink="false">A6W_mk65pFE</guid>
+      <pubDate>Wed, 03 Jun 2026 15:00:00 +0000</pubDate>
+      <description>Convidamos a Marina Evangelista, instrutora do Hub Sampa Games, para um bate-papo especial sobre o curso Game Dev e alguns desafios durante o desenvolvimento de jogos. 🎮
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/A6W_mk65pFE/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/A6W_mk65pFE.mp3?v=8336dd45f6" length="21856174" type="audio/mpeg"/>
+      <itunes:duration>2732</itunes:duration>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/A6W_mk65pFE/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Conheça os Instrutores do Hub: Matheus Strazza</title>
+      <link>https://jogarei.com.br/radio/6T7Jxlh6vgs/</link>
+      <guid isPermaLink="false">6T7Jxlh6vgs</guid>
+      <pubDate>Thu, 21 May 2026 15:00:00 +0000</pubDate>
+      <description>Neste episódio, chamamos Matheus Strazza, instrutor do curso de GameDev aqui do Hub Sampa Games! 🎮
+
+No bate-papo, o público poderá conhecer mais sobre a trajetória de Matheus e mergulhar nos bastidores do desenvolvimento de games, explorando processos, áreas de atuação e habilidades essenciais para quem quer entrar no universo dos jogos.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/6T7Jxlh6vgs/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/6T7Jxlh6vgs.mp3?v=6109aebe45" length="26383090" type="audio/mpeg"/>
+      <itunes:duration>3298</itunes:duration>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/6T7Jxlh6vgs/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Carreira em Games: O Que Ninguém Te Conta</title>
+      <link>https://jogarei.com.br/radio/dZpirdwEP5s/</link>
+      <guid isPermaLink="false">dZpirdwEP5s</guid>
+      <pubDate>Wed, 06 May 2026 15:00:00 +0000</pubDate>
+      <description>Neste episódio, chamamos a artista e ilustradora Mariana Louzada para uma conversa especial sobre o que ninguém te conta sobre o mercado de games. 👀
+
+Spoiler: a Mariana trouxe várias dicas sobre cursos, networking, portfólio… Tudo para você que quer começar sua carreira em games! 🎮
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/dZpirdwEP5s/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/dZpirdwEP5s.mp3?v=99d6ccf10e" length="19166816" type="audio/mpeg"/>
+      <itunes:duration>2396</itunes:duration>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/dZpirdwEP5s/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Especial gamescom latam 2026</title>
+      <link>https://jogarei.com.br/radio/_4ty_HEuinI/</link>
+      <guid isPermaLink="false">_4ty_HEuinI</guid>
+      <pubDate>Sat, 02 May 2026 15:00:00 +0000</pubDate>
+      <description>Gravamos um podcast exclusivo diretamente da gamescom latam 2026!
+
+Com Zett Ribeiro (Coordenador Pedagógico), Marina Evangelista (Instrutora) e Mush Spavier (Aluna) falando sobre a importância de eventos como a gamescom para o universo gamer e para o desenvolvimento da carreira gamedev!
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/_4ty_HEuinI/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/_4ty_HEuinI.mp3?v=67c523264f" length="11465709" type="audio/mpeg"/>
+      <itunes:duration>1433</itunes:duration>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/_4ty_HEuinI/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Primeiros Passos no Mercado de Games #3</title>
+      <link>https://jogarei.com.br/radio/pX9g0OnfKNo/</link>
+      <guid isPermaLink="false">pX9g0OnfKNo</guid>
+      <pubDate>Wed, 22 Apr 2026 15:00:00 +0000</pubDate>
+      <description>Neste episódio chamamos os alunos Lukas Rodrigues e Vinícius Gonzaga do curso GameDev para um bate-papo sobre o que realmente importa para quem está começando a trilhar um caminho de sucesso no mercado gamer.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/pX9g0OnfKNo/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/pX9g0OnfKNo.mp3?v=ca5b4cd692" length="18099139" type="audio/mpeg"/>
+      <itunes:duration>2262</itunes:duration>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/pX9g0OnfKNo/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Por dentro do curso GameDev #2</title>
+      <link>https://jogarei.com.br/radio/lpaVQs67nGk/</link>
+      <guid isPermaLink="false">lpaVQs67nGk</guid>
+      <pubDate>Mon, 30 Mar 2026 15:00:00 +0000</pubDate>
+      <description>Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/lpaVQs67nGk/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/lpaVQs67nGk.mp3?v=fea7e09e08" length="24192984" type="audio/mpeg"/>
+      <itunes:duration>3024</itunes:duration>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/lpaVQs67nGk/#transcricao" type="text/html" language="pt"/>
+    </item>
+    <item>
+      <title>Conheça o Hub</title>
+      <link>https://jogarei.com.br/radio/4ZRRpH3zJj0/</link>
+      <guid isPermaLink="false">4ZRRpH3zJj0</guid>
+      <pubDate>Wed, 11 Mar 2026 15:00:00 +0000</pubDate>
+      <description>Conheça o Hub Sampa Games, o centro de inovação para quem já atua ou deseja ingressar no mercado de jogos eletrônicos. A iniciativa visa ser um espaço de formação de profissionais do setor de games e de encontros e conexões com diversos atores do mercado.
+
+O Hub Sampa Games tem o objetivo de reduzir desigualdades econômicas, ampliar a empregabilidade e incentivar o empreendedorismo no setor de jogos eletrônicos. Para isso, vai oferecer qualificação profissional para jovens a partir de 16 anos da cidade de São Paulo e promover a interação entre empresas, startups, desenvolvedores e instituições de ensino, nacionais e internacionais, para conectar jovens talentos a esse mercado em expansão, através de atividades como Workshops e Mentorias coletivas.
+
+Conversa do HubSampaGames (https://www.youtube.com/@HubSampaGames), na Rádio Jogarei: https://jogarei.com.br/radio/4ZRRpH3zJj0/</description>
+      <enclosure url="https://media.jogarei.com.br/radio/4ZRRpH3zJj0.mp3?v=65c12b07d4" length="13879841" type="audio/mpeg"/>
+      <itunes:duration>1735</itunes:duration>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <podcast:transcript url="https://jogarei.com.br/radio/4ZRRpH3zJj0/#transcricao" type="text/html" language="pt"/>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,1 @@
+function e({states:e=0,games:t=0}={}){return!e&&!t?`Abra um jogo ou um estado para começar`:`${t===1?`1 jogo visto`:`${t} jogos vistos`} · ${e} de 27 estados`}function t(e=0){return`${Math.round(Math.min(e,27)/27*100)}%`}export{e as n,t};

@@ -1,0 +1,1 @@
+import{t as e}from"./subscribe-client.DIDtHdpq.js";e();

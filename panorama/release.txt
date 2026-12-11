@@ -1,0 +1,15 @@
+Panorama dos jogos brasileiros 2026
+
+O Jogarei, catálogo aberto de jogos feitos no Brasil, conta 4.119 jogos com origem brasileira confirmada ou provável (715 prováveis), de 2.140 estúdios, em 11 de dezembro de 2026.
+
+- 38% dos jogos brasileiros de estado conhecido são de São Paulo; 14 estados aparecem no catálogo.
+- 589 jogos brasileiros saíram em 2026 até agora, contra 294 em todo o ano de 2025: 100% a mais.
+- 30% dos 4.119 jogos brasileiros do catálogo são gratuitos.
+- 10% dos jogos do catálogo saem no celular (Android ou iOS).
+- Casual é o gênero mais frequente entre os lançamentos de 2026: 184 jogos, 31% do ano.
+
+Método: um jogo entra na conta quando uma fonte confirma a origem brasileira, ou como provável quando só o texto da própria página a indica; as fontes e o que cada uma prova estão em https://jogarei.com.br/metodologia/. Os números são contagens e proporções desse catálogo, recalculadas a cada coleta semanal. Um jogo pode ter vários gêneros e várias plataformas.
+
+Números completos e gráficos: https://jogarei.com.br/panorama/
+Planilha (CC BY 4.0, citar "Jogarei"): https://jogarei.com.br/panorama/numeros.csv
+Imprensa: https://jogarei.com.br/imprensa/

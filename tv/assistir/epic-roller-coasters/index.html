@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><script>(function(){const imgProxy = "https://img.jogarei.com.br";
+const aliases = {"apple":["is1-ssl.mzstatic.com","is3-ssl.mzstatic.com","is5-ssl.mzstatic.com","is2-ssl.mzstatic.com","is4-ssl.mzstatic.com"],"steam":["shared.akamai.steamstatic.com"],"steam-avatar":["avatars.fastly.steamstatic.com"],"itch":["img.itch.zone"],"gamejolt":["m.gjcdn.net"],"play":["play-lh.googleusercontent.com"],"big":["bigjogos.s3.us-east-2.amazonaws.com"],"wiki":["upload.wikimedia.org"],"wiki-commons":["commons.wikimedia.org"],"wiki-thumb":["thumb.wikimedia.org"],"igdb":["images.igdb.com"],"zion":["zion-games.com"]};
+
+      // the same rule as src/lib/images.js, for images a script sets (Discover, Salvos)
+      const prefix = imgProxy + '/';
+      window.jogareiImage = (url) => {
+        if (!/^(https?:)?\/\//i.test(url || '')) return url;
+        try {
+          const u = new URL(url, location.href);
+          if (u.username || u.password || u.port) return url;
+          const alias = Object.keys(aliases).find((a) => aliases[a].includes(u.hostname.toLowerCase()));
+          return alias ? prefix + alias + u.pathname + u.search : url;
+        } catch (e) {
+          return url;
+        }
+      };
+      // the proxy failed: back to the original host
+      document.addEventListener('error', (event) => {
+        const img = event.target;
+        // JO548: with a srcset the picture that failed is currentSrc, and a srcset outranks src,
+        // so it is dropped and the src's original loads
+        if (img.tagName !== 'IMG' || img.dataset.proxyFallback || !(img.currentSrc || img.src).startsWith(prefix)) return;
+        const rest = img.src.startsWith(prefix) ? img.src.slice(prefix.length) : '';
+        const hosts = aliases[rest.slice(0, rest.indexOf('/'))];
+        if (!Array.isArray(hosts)) return;
+        img.dataset.proxyFallback = '1';
+        img.removeAttribute('srcset');
+        if (img.parentElement && img.parentElement.tagName === 'PICTURE') img.parentElement.querySelectorAll('source').forEach((s) => s.remove());
+        img.src = 'https://' + hosts[0] + rest.slice(rest.indexOf('/'));
+      }, true);
+    })();</script><script>(function(){const gtm = "GTM-WVNF5Q9S";
+
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+      // JO578: the 186 KB tag waits for the load event, so on a slow phone it no longer shares
+      // the link with the first image; the queue above keeps the page_view, sent once it runs.
+      // A visitor who leaves before the load event sends none: accepted (62% of sessions were
+      // not engaged in the week to 2026-12-11; LCP medians fell 0.2-1.9 s on a phone)
+      const load = () => {
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=' + gtm;
+        document.head.appendChild(s);
+      };
+      if (document.readyState === 'complete') load();
+      else window.addEventListener('load', () => setTimeout(load, 0), { once: true });
+    })();</script><link rel="preconnect" href="https://img.jogarei.com.br"><title>Epic Roller Coasters na Jogarei TV</title><meta name="description" content="Montanhas-russas para percorrer em três modos, clássico, tiro e corrida, e para chamar os amigos. Na Jogarei TV, no programa De graça."><meta name="robots" content="noindex"><link rel="canonical" href="https://jogarei.com.br/tv/assistir/epic-roller-coasters/"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/manifest.webmanifest"><meta name="theme-color" content="#211D1A"><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="swap"><script>(function(){const base = "/";
+
+      if ('serviceWorker' in navigator) {
+        addEventListener('load', () => navigator.serviceWorker.register(base + 'sw.js', { scope: base }).catch(() => {}));
+      }
+    })();</script><meta property="og:type" content="website"><meta property="og:site_name" content="Jogarei"><meta property="og:locale" content="pt_BR"><meta property="og:title" content="Epic Roller Coasters na Jogarei TV"><meta property="og:description" content="Montanhas-russas para percorrer em três modos, clássico, tiro e corrida, e para chamar os amigos. Na Jogarei TV, no programa De graça."><meta property="og:url" content="https://jogarei.com.br/tv/assistir/epic-roller-coasters/"><meta property="og:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787790/ss_c19c393af950d1cef0879d40984a302abb42d9ff.1920x1080.jpg?t=1795121856"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/787790/ss_c19c393af950d1cef0879d40984a302abb42d9ff.1920x1080.jpg?t=1795121856"><link rel="stylesheet" href="/_astro/Base.C1WwWNIL.css"><style>.go[data-astro-cid-si2aazvn]{text-align:center;padding:48px 16px}
+</style></head><body><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WVNF5Q9S" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript><main><meta http-equiv="refresh" content="0; url=/tv/?programa=de-graca&amp;jogo=epic-roller-coasters"><p class="go" data-astro-cid-si2aazvn><a href="/tv/?programa=de-graca&amp;jogo=epic-roller-coasters" data-astro-cid-si2aazvn>Assistir Epic Roller Coasters na Jogarei TV</a></p><script>(function(){const watch = "/tv/?programa=de-graca&jogo=epic-roller-coasters";
+location.replace(watch);})();</script></main><script type="module" src="/_astro/Base.astro_astro_type_script_index_0_lang.dhpz_Gl8.js"></script></body></html>

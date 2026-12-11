@@ -1,0 +1,1 @@
+import{n as e}from"./melhores-client.DQexwvXH.js";var t=e();for(let e of document.querySelectorAll(`[data-melhores-promo]`)){let{opens:n=``,closes:r=``,openText:i,beforeText:a}=e.dataset;t>r?e.remove():t<n&&a?(e.querySelector(`[data-line]`).textContent=a,e.querySelector(`[data-go]`).textContent=`Ver indicados`):i&&(e.querySelector(`[data-line]`).textContent=i)}

@@ -1,0 +1,1 @@
+function e(e=document){e.querySelectorAll(`img[data-defer-src]`).forEach(e=>{let t=e.dataset.deferSrc??``;delete e.dataset.deferSrc,t&&!e.getAttribute(`src`)&&(e.src=window.jogareiImage?.(t)??t)})}var t=!1;function n(){if(t)return;t=!0;let n=()=>requestAnimationFrame(()=>e());document.readyState===`complete`?n():window.addEventListener(`load`,n,{once:!0})}n();

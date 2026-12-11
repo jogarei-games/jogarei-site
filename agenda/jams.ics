@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Jogarei//Agenda//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Game jams brasileiras (Jogarei)
+X-WR-TIMEZONE:America/Sao_Paulo
+BEGIN:VEVENT
+UID:mago-brazilian-gamejam-0@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261216
+SUMMARY:Mago Brazilian GameJam #0
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/mago-brazilian-gamejam-0/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/mago-brazili
+ an-gamejam-0/
+END:VEVENT
+BEGIN:VEVENT
+UID:godot-br-natal-2@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:Godot BR natal 2
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/godot-br-natal-2/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/godot-br-nat
+ al-2/
+END:VEVENT
+BEGIN:VEVENT
+UID:piauindie-game-jam-2026@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Piauindie Game Jam 2026
+LOCATION:PI
+URL:https://jogarei.com.br/agenda/piauindie-game-jam-2026/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/piauindie-ga
+ me-jam-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:gigajam4@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270111
+SUMMARY:GIGAJAM #4 | Especial de Fim de Ano | Year-End Special
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/gigajam4/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/gigajam4/
+END:VEVENT
+BEGIN:VEVENT
+UID:maratona-d20age@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270125
+SUMMARY:1ª Maratona Criativa d20age RPG de Dédalos Sinistros!
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/maratona-d20age/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/maratona-d20
+ age/
+END:VEVENT
+BEGIN:VEVENT
+UID:global-game-jam-2027@jogarei.com.br
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270201
+SUMMARY:Global Game Jam 2027
+LOCATION:Online
+URL:https://jogarei.com.br/agenda/global-game-jam-2027/
+DESCRIPTION:Jam. Mais na agenda: https://jogarei.com.br/agenda/global-game-
+ jam-2027/
+END:VEVENT
+END:VCALENDAR

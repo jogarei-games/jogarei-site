@@ -1,0 +1,1 @@
+import{r as e}from"./save.CLpVL5ok.js";e(),document.querySelectorAll(`[data-copy]`).forEach(e=>{e.addEventListener(`click`,async()=>{let t=e.parentElement?.querySelector(`[data-badge-code]`)?.textContent??``;try{await navigator.clipboard.writeText(t),e.textContent=`Copied`}catch{e.textContent=`Select and copy the code`}})});
